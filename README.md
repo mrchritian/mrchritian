@@ -1,6 +1,6 @@
 # Christian Moïse, known as MrChritian 
 
-Forex Trader HT | Web developer | Entrepreneur
+Haitian Entrepreneur | Web developer | Forex Trader
 
 ---
 
