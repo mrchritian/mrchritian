@@ -1,4 +1,4 @@
-# Christian Moïse know as MrChritian 
+# Christian Moïse, known as MrChritian 
 
 Forex Trader HT | Web developer | Entrepreneur
 
@@ -13,10 +13,9 @@ Forex Trader HT | Web developer | Entrepreneur
 
 **Social networking**
 
-- 📲 Instagram: @mrchritian00
-- 📲 linkedln: https://www.linkedin.com/in/christian-moïse
-- 🎵 TikTok: @mrchritian
+- 📲 Instagram:https://www.instagram.com/mrchritian00
+- 📲 linkedln:https://www.linkedin.com/in/christian-moïse-188b86352?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- 🎵 TikTok:https://www.tiktok.com/@mrchritian
 - 🔗 https://hoo.be/mrchritian
 - 🔗 https://linktr.ee/MrChritian
-- 🔗 https://beacons.ai/mrchritian
 - 🔗 https://t.me/mrchritianfx
